@@ -21,6 +21,8 @@ Os caminhos apontam para `~/projetos/asf/seminigra/` no servidor original.
 | Preparo do depósito (table2asn) | `81_*` a `85_*` |
 | Dados e figuras do portal | `86_portal_dados.py`, `87_portal_figuras.py` |
 | Gráficos da anotação funcional por banco | `91_portal_funcional.py`, `92_funcional_repositorio.py` |
+| Sensibilidade do purge_dups aos cortes de cobertura (a purga final não mudou) | `88_purge_cortes.sh`, `88_hist.py`, `88_metricas.py` |
+| Figuras e estatísticas do manuscrito | `89_fig_*`, `89_funcional_final.py`, `89_modelos_qualidade.py`, `89_satelites_fase.py` |
 
 ## Testes e versões anteriores
 
