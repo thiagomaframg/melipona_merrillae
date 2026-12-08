@@ -123,6 +123,11 @@ They are a record of the analyses run on one shared server (80 threads, about 25
 Paths are hard-coded, comments are in Portuguese, and the software (conda environments, containers, databases) must be
 installed separately. SignalP and Phobius require their own licences.
 
+## License
+
+The scripts in `scripts/` are released under the [MIT License](LICENSE). The figures, results, resources and text
+describe a manuscript in preparation and are not covered by it.
+
 ## Contact
 
 Thiago Mafra Batista ([@thiagomaframg](https://github.com/thiagomaframg))
