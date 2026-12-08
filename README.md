@@ -32,22 +32,85 @@ come from a different individual, so 28.9 mixes assembly error with variation be
 
 ![Snail plot](figures/snail_plot.png)
 
-## Annotation
-
-| Metric | Value |
-|---|---|
-| Genes | 12,456 |
-| Protein-coding genes | 10,553 |
-| mRNAs | 20,990 |
-| BUSCO, proteins (longest isoform) | C 99.6% [S 99.1, D 0.5], F 0.1, M 0.3 |
-| Protein-coding genes with functional annotation | 9,902 |
+## Repeats
 
 Two satellites make up most of the repetitive fraction: **MmerSat02-196** (196 bp monomer, 37.7% of the genome) and
 **MmerSat01-2453** (2,453 bp, 28.7%).
 
 ![Composition and satellite architecture](figures/composition_architecture.png)
 
-**Mitogenome:** 18,359 bp, 13 protein-coding genes, 22 tRNAs and 2 rRNAs. The core of the control region varies
+## Gene annotation
+
+### Prediction
+
+Genes were predicted on the final assembly with **NCBI EGAPx 1.0.1** (support data 20260709, taxid 596980), using the
+three RNA-seq libraries (unstranded), protein alignments with miniprot, Gnomon, tRNAscan-SE and cmsearch. The
+mitogenome was added to the input as a bait, so that mitochondrial reads would not map to nuclear mitochondrial
+insertions (NUMTs); it received no nuclear gene model. HISAT2 aligned 97.2–97.6% of the RNA-seq reads to this input.
+
+### Curation
+
+| Step | Genes | Protein-coding |
+|---|---:|---:|
+| EGAPx output | 12,175 | 10,635 |
+| Removed: 1 NUMT fragment and 24 genes with transposable-element domains | −25 | −25 |
+| Removed after review: 44 probable transposable elements and 1 satellite artefact | −45 | −45 |
+| Partial models reclassified: 9 as pseudogenes, 3 as lncRNA | −9 | −12 |
+| **Final set** | **12,096** | **10,553** |
+
+Pseudogenes are counted separately. Two coding sequences were also extended. No retained gene has half or more of its
+coding sequence in satellite DNA. EGAPx flagged 51 genes as possibly prokaryotic; the review found all of them to be
+bee nuclear genes (introns, RNA-seq support, insect homologues).
+
+### Gene set
+
+| Feature | Count |
+|---|---:|
+| Protein-coding genes | 10,553 |
+| lncRNA genes | 1,092 |
+| tRNA / snRNA / rRNA / snoRNA genes | 174 / 159 / 92 / 21 |
+| Other ncRNA genes | 5 |
+| **Total genes** | **12,096** |
+| Pseudogenes (including 126 of non-coding RNAs) | 360 |
+| mRNAs | 20,990 |
+| Protein-coding genes with two or more mRNAs | 4,476 |
+
+| Structure of protein-coding genes | Value |
+|---|---:|
+| Mean / median gene length | 17,270 / 3,886 bp |
+| Mean exons per mRNA | 8.7 |
+| Mean CDS length per mRNA | 1,974 bp |
+| Single-exon genes | 327 |
+
+BUSCO 5.8.2 on the proteins (longest isoform per gene, hymenoptera_odb12, n = 5,920):
+**C 99.6% [S 99.1, D 0.5], F 0.1, M 0.3**.
+
+### Functional annotation
+
+| Source | Genes | % of protein-coding |
+|---|---:|---:|
+| eggNOG-mapper 2.1.12 (eukaryotes) | 9,861 | 93.4 |
+| InterPro (InterProScan 6.0.0, InterPro 109.0) | 9,199 | 87.2 |
+| Pfam | 8,807 | 83.5 |
+| GO (InterPro and eggNOG) | 8,713 | 82.6 |
+| KEGG orthologue | 6,374 | 60.4 |
+| Swiss-Prot, insects (DIAMOND, identity ≥ 40%, coverage ≥ 50%) | 4,550 | 43.1 |
+| Signal peptide (SignalP 6.0, fast mode) | 1,324 | 12.5 |
+| Transmembrane helix (Phobius 1.01) | 2,858 | 27.1 |
+| **eggNOG, InterPro or Swiss-Prot** | **9,902** | **93.8** |
+
+![Functional annotation](figures/functional_overview.png)
+
+### Caveats
+
+- 20 genes overlapping transposable elements could not be classified and were kept.
+- 20 gene models remain partial.
+- For the two extended coding sequences, the InterPro, eggNOG, GO and Swiss-Prot results are those of the shorter
+  versions, and SignalP and Phobius were not rerun.
+
+## Mitogenome
+
+18,359 bp, 13 protein-coding genes, 22 tRNAs and 2 rRNAs. The core of the control region varies
 between molecules and has no consensus; the sequence there follows one real read.
 
 ## Contaminant screening
@@ -91,7 +154,7 @@ assembly), all at least 95.7% repeat-masked, had no hit and are essentially unas
 7. Genes: EGAPx 1.0.1, filtered for NUMT, transposable-element and partial models.
 8. Function: eggNOG-mapper 2.1.12, InterProScan 6.0.0 (InterPro 109.0), DIAMOND against insect Swiss-Prot, SignalP 6.0,
    Phobius 1.01.
-9. Quality: BUSCO 6.0.0, Merqury, CRAQ, read mapping; contaminant screening with FCS-adaptor and BLAST.
+9. Quality: BUSCO (6.0.0 on the genome, 5.8.2 on the proteins), Merqury, CRAQ, read mapping; contaminant screening with FCS-adaptor and BLAST.
 
 Details of the assembly steps (in Portuguese) are in [docs/metodologia_montagem.md](docs/metodologia_montagem.md).
 [scripts/README.md](scripts/README.md) shows which scripts produced the final version and which were tests.
