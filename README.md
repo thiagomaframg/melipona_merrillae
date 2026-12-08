@@ -9,9 +9,9 @@ file names still use "seminigra".
 
 ## Genome portal
 
-**Portal:** *link to be added.*
+**Portal:** under construction, not online yet.
 
-The portal provides gene search, assembly and annotation summaries, and downloads of the genome, gene models (GFF3),
+It will provide gene search, assembly and annotation summaries, and downloads of the genome, gene models (GFF3),
 proteins, functional annotation, ncRNAs, repeats and the mitogenome. Sequence files are not stored in this repository.
 
 ## Assembly
