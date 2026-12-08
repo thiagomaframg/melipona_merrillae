@@ -21,6 +21,7 @@ import matplotlib.pyplot as plt
 P = pathlib.Path.home() / "projetos/asf/seminigra"
 PORTAL, REPO = P / "portal_mmerrillae", P / "melipona_merrillae"
 FC = json.load(open(PORTAL / "data/functional_charts.json"))
+PAGES = "https://thiagomaframg.github.io/melipona_merrillae"   # GitHub Pages, servido de docs/
 SLUG = {"InterPro": "interpro", "Pfam": "pfam", "GO": "go", "KEGG KO": "kegg", "eggNOG": "eggnog_cog",
         "Swiss-Prot (insects)": "swissprot", "SignalP": "signalp", "Transmembrane helix (Phobius)": "phobius"}
 
@@ -68,9 +69,8 @@ for s in FC["sources"]:
     pct = 100 * s["n"] / FC["total"]
     blocks += [f"<details>\n<summary><b>{s['name']}</b>: {s['n']:,} genes ({pct:.1f}%)</summary>", "",
                f"![{s['title']}](figures/functional/{SLUG[s['name']]}.png)", "", s["note"], "", "</details>", ""]
-blocks += ["The same charts in a single interactive page: "
-           "[docs/functional_annotation.html](docs/functional_annotation.html). GitHub shows only its source code, "
-           "so download the file and open it in a browser.", "<!-- /functional-charts -->"]
+blocks += [f"**[Open the interactive version]({PAGES}/functional_annotation.html)**: click a database in panel (a) and "
+           "its chart appears in panel (b).", "<!-- /functional-charts -->"]
 readme = (REPO / "README.md").read_text()
 new, n = re.subn(r"<!-- functional-charts -->.*?<!-- /functional-charts -->", lambda m: "\n".join(blocks), readme,
                  flags=re.S)

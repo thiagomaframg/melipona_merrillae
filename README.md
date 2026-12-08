@@ -297,7 +297,7 @@ Genes with at least one predicted helix.
 
 </details>
 
-The same charts in a single interactive page: [docs/functional_annotation.html](docs/functional_annotation.html). GitHub shows only its source code, so download the file and open it in a browser.
+**[Open the interactive version](https://thiagomaframg.github.io/melipona_merrillae/functional_annotation.html)**: click a database in panel (a) and its chart appears in panel (b).
 <!-- /functional-charts -->
 
 ### Caveats
