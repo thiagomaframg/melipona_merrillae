@@ -1,0 +1,38 @@
+gene	tipo	inicio	fim	fita	nt	aa	codon_inicial	parada	id_Mscut	aa_Mscut	id_Mcap	aa_Mcap
+trnI	tRNA	1	67	+	67							
+trnA	tRNA	68	128	+	61							
+trnK	tRNA	129	197	-	69							
+trnM	tRNA	208	277	+	70							
+nad2	CDS	364	1345	+	982	327	ATA	T--	95.7	327	96.3	327
+trnC	tRNA	1346	1409	+	64							
+trnW	tRNA	1410	1474	+	65							
+trnY	tRNA	1476	1542	-	67							
+cox1	CDS	1601	3163	+	1563	520	ATT	TAA	99.4	520	99.0	521
+trnL2	tRNA	3169	3233	+	65							
+cox2	CDS	3234	3908	+	675	224	ATA	TAA	98.7	225	98.2	225
+trnD	tRNA	3916	3981	+	66							
+atp8	CDS	3991	4149	+	159	52	ATA	TAA	96.2	52	96.2	52
+atp6	CDS	4140	4823	+	684	227	ATG	TAA	99.1	227	97.8	227
+cox3	CDS	4839	5618	+	780	259	ATG	TAA	98.1	259	98.1	259
+trnG	tRNA	5627	5692	+	66							
+nad3	CDS	5693	6046	+	354	117	ATA	TAA	96.6	117	98.3	117
+trnR	tRNA	6049	6116	-	68							
+trnN	tRNA	6120	6183	+	64							
+trnS1	tRNA	6187	6243	+	57							
+trnE	tRNA	6244	6311	+	68							
+trnF	tRNA	6306	6371	-	66							
+nad5	CDS	6399	8018	-	1620	539	ATA	TAA	94.8	539	93.7	539
+trnH	tRNA	8046	8107	-	62							
+nad4	CDS	8108	9413	-	1306	435	ATG	T--	96.1	435	96.6	435
+nad4L	CDS	9417	9692	-	276	91	ATA	TAA	94.5	90	94.5	91
+trnT	tRNA	9715	9780	-	66							
+trnP	tRNA	9781	9845	-	65							
+nad6	CDS	9872	10396	+	525	174	ATG	TAA	94.8	174	94.3	174
+cytb	CDS	10397	11540	+	1144	381	ATG	T--	98.2	381	98.4	381
+trnS2	tRNA	11541	11606	+	66							
+nad1	CDS	11605	12531	-	927	308	ATA	TAA	96.1	310	95.5	310
+trnL1	tRNA	12532	12600	-	69							
+rrnL	rRNA	12601	13938	-	1338							
+trnV	tRNA	13939	14006	-	68							
+rrnS	rRNA	14007	14752	-	746							
+trnQ	tRNA	14786	14853	-	68							

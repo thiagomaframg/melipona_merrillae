@@ -1,0 +1,30 @@
+# MitoCurator sobre o mitogenoma v4 de Melipona merrillae (CQ946), reads ONT. Modo suggest: nada é aplicado.
+# Código: ~/projetos/mitogenomas/mitocurator-freeze (feature/benchmark-freeze, 9e5189e).
+project:
+  name: Mmer_mito_v4
+  organism: "Melipona merrillae"
+  topology: circular
+  genetic_code: 5
+  gb_division: INV
+  rotate_to: COX1
+
+input:
+  mitogenome: /home/thiagomafra/projetos/asf/seminigra/49_mitocondria/13_mitocurator/entrada/Mmer_mitogenoma_v4.gb
+  reference_gb: /home/thiagomafra/projetos/asf/scutellaris/Mscutellaris_mtDNA.gb
+
+output:
+  outdir: /home/thiagomafra/projetos/asf/seminigra/49_mitocondria/13_mitocurator/suggest
+
+reads:
+  technology: ont
+  ont: /home/thiagomafra/projetos/asf/seminigra/49_mitocondria/13_mitocurator/reads/ont_mito.fq.gz
+
+refinement:
+  control_region_flanks: [["tRNA-Ile", "tRNA-Gln"]]
+
+local_consensus:
+  mode: suggest
+  threads: 16
+
+tools:
+  mitfi_jar: /home/thiagomafra/bin/MitoFinder/mitfi/mitfi.jar

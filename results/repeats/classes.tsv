@@ -1,0 +1,54 @@
+categoria	classe	pb	pct_genoma
+Satélite	MmerSat02	328090106	37.673
+Satélite	MmerSat01	249467458	28.645
+Satélite	MmerSat03	641444	0.074
+Satélite	MmerSat04	296868	0.034
+Satélite	Satellite	14180	0.002
+Intra-array (associado a satélite)	Unknown	10196389	1.171
+Origem mitocondrial (NUMT)	Mitochondrial/NUMT	11680906	1.341
+SINE	SINE/U	343992	0.039
+LINE	LINE/R2-NeSL	941010	0.108
+LINE	LINE/R1	918019	0.105
+LINE	LINE/I-Jockey	799777	0.092
+LINE	LINE/I	425906	0.049
+LINE	LINE/CR1	125414	0.014
+LINE	LINE/R2	73018	0.008
+LINE	LINE/L2	45502	0.005
+LINE	LINE/RTE-RTE	21976	0.003
+LTR	LTR/Unknown	1533253	0.176
+LTR	LTR/Gypsy	1362549	0.156
+LTR	LTR/Pao	1222716	0.140
+LTR	LTR/Copia	880923	0.101
+LTR	LTR	1127	0.000
+LTR	LTR/Caulimovirus	168	0.000
+Transposons de DNA	DNA/TcMar-Tc1	3935164	0.452
+Transposons de DNA	DNA/PiggyBac	2043563	0.235
+Transposons de DNA	DNA/TcMar-Mariner	1320878	0.152
+Transposons de DNA	DNA/MULE-MuDR	356199	0.041
+Transposons de DNA	DNA/TcMar-Tc4	278787	0.032
+Transposons de DNA	DNA/hAT-Charlie	256334	0.029
+Transposons de DNA	DNA/hAT-Ac	248775	0.029
+Transposons de DNA	DNA/Maverick	218314	0.025
+Transposons de DNA	DNA/Merlin	204935	0.024
+Transposons de DNA	DNA/Sola-1	175771	0.020
+Transposons de DNA	DNA/TcMar-Tigger	127830	0.015
+Transposons de DNA	DNA	113499	0.013
+Transposons de DNA	DNA/TcMar	100467	0.012
+Transposons de DNA	DNA/TcMar-ISRm11	92546	0.011
+Transposons de DNA	DNA/hAT-Tip100	67682	0.008
+Transposons de DNA	DNA/PIF-Harbinger	57184	0.007
+Transposons de DNA	DNA/TcMar-Fot1	55962	0.006
+Transposons de DNA	DNA/CMC-EnSpm	40506	0.005
+Transposons de DNA	DNA/Kolobok-T2	37799	0.004
+Transposons de DNA	DNA/CMC-Transib	30684	0.004
+Transposons de DNA	DNA/TcMar-Stowaway	28616	0.003
+Transposons de DNA	DNA/hAT-Blackjack	25311	0.003
+Transposons de DNA	DNA/CMC-Chapaev-3	23951	0.003
+Transposons de DNA	DNA/IS3EU	11135	0.001
+Transposons de DNA	DNA/PIF-Spy	10158	0.001
+Transposons de DNA	DNA/TcMar-Pogo	6882	0.001
+Rolling circle	RC/Helitron	71058	0.008
+Não classificados	Unknown	24031967	2.759
+RNAs (rRNA e outros)	rRNA	900083	0.103
+Repetições simples	Simple_repeat	8441503	0.969
+Baixa complexidade	Low_complexity	1745962	0.200

@@ -1,0 +1,19 @@
+# BUSCO version is: 5.8.2 
+# The lineage dataset is: hymenoptera_odb12 (Creation date: 2026-05-22, number of genomes: 78, number of BUSCOs: 5920)
+# Summarized benchmarking in BUSCO notation for file /home/thiagomafra/projetos/asf/seminigra/80_anotacao/filtro_v3/Mmer_proteins_longest_v3.faa
+# BUSCO was run in mode: proteins
+
+	***** Results: *****
+
+	C:99.6%[S:99.1%,D:0.5%],F:0.1%,M:0.3%,n:5920	   
+	5896	Complete BUSCOs (C)			   
+	5869	Complete and single-copy BUSCOs (S)	   
+	27	Complete and duplicated BUSCOs (D)	   
+	7	Fragmented BUSCOs (F)			   
+	17	Missing BUSCOs (M)			   
+	5920	Total BUSCO groups searched		   
+
+Dependencies and versions:
+	hmmsearch: 3.3
+	python: sys.version_info(major=3, minor=10, micro=12, releaselevel='final', serial=0)
+	busco: 5.8.2
