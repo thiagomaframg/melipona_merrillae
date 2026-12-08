@@ -25,7 +25,7 @@ Os caminhos apontam para `~/projetos/asf/seminigra/` no servidor original.
 
 | Scripts | Assunto |
 |---|---|
-| `04_*`, `05_*`, `17_afs_pool.sh` | tamanho do genoma por k-mers e mistura de haplótipos |
+| `04_*`, `05_*`, `17_afs_pool.sh`, `17_afs_plot.py` | tamanho do genoma por k-mers e mistura de haplótipos |
 | `06_*` a `16_*` | hifiasm preliminar, purge_dups, Hi-C no hifiasm |
 | `16_flye.sh`, `18_*` a `23_*` | Flye |
 | `24_*` a `27_*` | NextDenovo |

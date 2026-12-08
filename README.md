@@ -27,6 +27,42 @@ All photos: GPA-INPA collection.
 It will provide gene search, assembly and annotation summaries, and downloads of the genome, gene models (GFF3),
 proteins, functional annotation, ncRNAs, repeats and the mitogenome. Sequence files are not stored in this repository.
 
+## Genome size and haplotypes
+
+### Genome size
+
+Flow cytometry gives **833 Mb**. This is the value used throughout; the final assembly (870.9 Mb) is about 105% of it.
+
+![K-mer spectrum of the nanopore reads](figures/kmer_spectrum.png)
+
+*K-mer spectrum (KMC) of the nanopore reads with quality ≥ Q25 (38.0 Gb).*
+
+K-mers do not independently confirm that size:
+
+- The single-copy peak is near 62×. The total number of k-mers divided by it gives about 560 Mb (k = 21) to 580 Mb
+  (k = 31), well below flow cytometry. The cause was not tested; under-sampling of satellite DNA is one hypothesis.
+- GenomeScope2 gave no usable estimate. It failed to converge on the Hi-C k-mers (k = 21 and 31, ploidy 1 to 4), and
+  an earlier run on all nanopore reads (ntCard, k = 17 and 19) returned about 120 Mb, which is incompatible with flow
+  cytometry and with the assembly. Those model fits are not shown.
+
+### Number of haplotypes in the nanopore DNA
+
+![Allele frequencies at single-copy genes](figures/haplotype_allele_frequencies.png)
+
+*Frequency of the alternative allele in nanopore reads (≥ Q25) mapped to an intermediate purged assembly: SNPs within
+single-copy BUSCO genes, at sites with 55–75× depth (MAPQ ≥ 20, base quality ≥ 15, at least 2 reads with the
+alternative allele). The first bar is mostly read error.*
+
+- A single diploid individual would give one peak near 0.5. Instead there are clear peaks near 0.16 and 0.33, and
+  weaker ones near 0.50, 0.67 and 0.83, close to multiples of 1/6.
+- The small k-mer peaks near 9× and 21× (roughly 1/6 and 2/6 of 62×) are compatible with this.
+- **Interpretation:** the nanopore DNA probably mixes about six haplotypes (for example, six haploid males or three
+  diploid individuals). This is a hypothesis, not a proof: the number of individuals in the sample is not known.
+- For this reason the assembly was built as a collapsed, unphased consensus.
+
+Histogram values: [results/haplotypes](results/haplotypes/allele_frequencies_busco_depth55-75.tsv). Scripts:
+[17_afs_pool.sh](scripts/17_afs_pool.sh) and [17_afs_plot.py](scripts/17_afs_plot.py).
+
 ## Assembly
 
 | Metric | Value |
@@ -311,8 +347,8 @@ Details of the assembly steps (in Portuguese) are in [docs/metodologia_montagem.
 scripts/     analysis scripts, numbered in the order they were written
 docs/        assembly methods
 resources/   satellite consensus sequences and the repeat library
-results/     BUSCO summaries, repeat tables, mitogenome gene table
-figures/     figures used by the portal
+results/     BUSCO summaries, repeat tables, mitogenome gene table, allele frequencies
+figures/     figures used by the portal and this page
 photos/      photos of the species (GPA-INPA collection)
 ```
 
