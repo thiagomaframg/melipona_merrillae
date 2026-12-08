@@ -100,7 +100,9 @@ come from a different individual, so 28.9 mixes assembly error with variation be
 3. Screening of the families for further satellites and mitochondrial origin; 10 were relabelled
    ([list](resources/repeat_library/Mmer_passo2_alteracoes.tsv)).
 4. RepeatMasker with the final library of 1,070 sequences ([Mmer_passo2_v2.fa](resources/repeat_library/Mmer_passo2_v2.fa)):
-   the RepeatModeler families plus MmerSat03 and MmerSat04.
+   the RepeatModeler families plus MmerSat03 and MmerSat04. The file provided here has 1,069: one 32-bp family
+   (`rnd-6_family-2748`), which is the nanopore ligation adapter, was removed afterwards. It had no match in the
+   current assembly.
 5. Each base counted once. Dispersed families found almost entirely inside satellite arrays were counted there as
    "intra-array", and divergence from the consensus was measured as Kimura distance.
 
