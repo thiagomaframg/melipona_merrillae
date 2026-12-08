@@ -58,7 +58,7 @@ The final assembly was screened and **no adaptor and no evidence of contaminatio
 |---|---|---|
 | FCS-adaptor (`--euk`) | all scaffolds | no hits |
 | BLASTN megablast, `core_nt` (2026-11-21) | 25,760 windows of 10 kb, 215 Mb unmasked | 9 candidate windows, on 2 scaffolds |
-| BLASTX, `clustered_nr` (2026-11-20) | the 9 candidates | no sign of a foreign organism |
+| BLASTX, `clustered_nr` (2026-11-20) | the 9 candidates | bee or wasp proteins (3), a probable transposable element (1), no match (5) |
 | BLASTN without repeat masking | 8 scaffolds with unusual GC or coverage | arthropod hits only |
 
 Short matches outside Arthropoda (6.7 kb in total, on 9 scaffolds) include the candidate windows; those on scaffolds
