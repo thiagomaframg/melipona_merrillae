@@ -1,0 +1,11 @@
+fam	classe_repeatclassifier	classe_passo2	evidencia
+rnd-5_family-468	Unknown	Mitochondrial/NUMT	cons_mito=0.991; peg_mito=0.994
+rnd-3_family-5	Unknown	Mitochondrial/NUMT	cons_mito=1.000; peg_mito=0.994
+rnd-6_family-394	Unknown	Mitochondrial/NUMT	cons_mito=1.000; peg_mito=0.993
+rnd-4_family-342	Unknown	Mitochondrial/NUMT	cons_mito=1.000; peg_mito=0.983
+rnd-6_family-4288	Unknown	Mitochondrial/NUMT	cons_mito=0.905; peg_mito=0.843
+rnd-2_family-29	Unknown	Satellite/MmerSat01	sim_sat=0.592 (MmerSat01-2453)
+rnd-4_family-5	Unknown	Satellite/MmerSat01	sim_sat=0.584 (MmerSat01-2453)
+rnd-1_family-70	Unknown	Satellite/MmerSat01	sim_sat=0.662 (MmerSat01-2453)
+rnd-6_family-291	Simple_repeat	Satellite/MmerSat01	sim_sat=1.000 (MmerSat01-2453)
+rnd-6_family-4045	Unknown	Satellite/MmerSat03	sim_sat=0.787 (MmerSat03-290)

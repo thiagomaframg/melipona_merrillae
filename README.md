@@ -34,10 +34,74 @@ come from a different individual, so 28.9 mixes assembly error with variation be
 
 ## Repeats
 
-Two satellites make up most of the repetitive fraction: **MmerSat02-196** (196 bp monomer, 37.7% of the genome) and
-**MmerSat01-2453** (2,453 bp, 28.7%).
+**75.11%** of the assembly (654.1 Mb) is repetitive, mostly satellite DNA.
+
+### Method
+
+1. RepeatMasker 4.1.4 (rmblast 2.11.0) with the two main satellites, followed by hard-masking. MmerSat02-196 is a
+   consensus of tandem monomers found with TRF; MmerSat01-2453 is a consensus of near-complete copies in this genome,
+   located with the related satellite of *M. capixaba* as query.
+2. RepeatModeler 2.0.3 (`-LTRStruct`) on the masked genome: 1,066 families.
+3. Screening of the families for further satellites and mitochondrial origin; 10 were relabelled
+   ([list](resources/repeat_library/Mmer_passo2_alteracoes.tsv)).
+4. RepeatMasker with the final library of 1,070 sequences ([Mmer_passo2_v2.fa](resources/repeat_library/Mmer_passo2_v2.fa)):
+   the RepeatModeler families plus MmerSat03 and MmerSat04.
+5. Each base counted once. Dispersed families found almost entirely inside satellite arrays were counted there as
+   "intra-array", and divergence from the consensus was measured as Kimura distance.
+
+The RepeatModeler library was built on an earlier version of the assembly and applied again to the current one.
+
+### Composition
+
+| Category | Mb | % of genome |
+|---|---:|---:|
+| Satellite | 578.51 | 66.43 |
+| Intra-array (associated with satellites; 92 families) | 10.20 | 1.17 |
+| Mitochondrial origin (NUMT) | 11.68 | 1.34 |
+| DNA transposons | 9.87 | 1.13 |
+| LTR retrotransposons | 5.00 | 0.57 |
+| LINE | 3.35 | 0.39 |
+| SINE | 0.34 | 0.04 |
+| Rolling circle (Helitron) | 0.07 | 0.01 |
+| Unclassified | 24.03 | 2.76 |
+| rRNA | 0.90 | 0.10 |
+| Simple repeats | 8.44 | 0.97 |
+| Low complexity | 1.75 | 0.20 |
+| **Total repetitive** | **654.14** | **75.11** |
+
+The most abundant transposable-element superfamilies are TcMar-Tc1 (0.45% of the genome), PiggyBac (0.23%), LTR/Gypsy
+(0.16%) and TcMar-Mariner (0.15%). Full tables are in [results/repeats/](results/repeats/); in `categorias.tsv`, the
+values above are those of columns `B_pb` and `B_pct`.
+
+### Satellites
+
+| Satellite | Monomer | Mb | % of genome |
+|---|---|---:|---:|
+| MmerSat02 | 196 bp | 328.09 | 37.67 |
+| MmerSat01 | 2,453 bp | 249.47 | 28.65 |
+| MmerSat03 | 146 bp (and 290 bp dimer) | 0.64 | 0.07 |
+| MmerSat04 | 115 bp | 0.30 | 0.03 |
+
+MmerSat04 is probably a repeat of the rDNA intergenic spacer.
 
 ![Composition and satellite architecture](figures/composition_architecture.png)
+
+### Divergence landscape
+
+![Repeat divergence landscape](figures/repeat_landscape.png)
+
+MmerSat02 has one broad peak, while MmerSat01 has several, partly because a single 2,453 bp consensus represents it.
+NUMT copies cluster close to their consensus, which suggests that they were amplified after insertion (an inference,
+not a test).
+
+### Caveats
+
+- RepeatModeler consensus sequences were not curated by hand, apart from trimming one rRNA family that overlapped
+  MmerSat04.
+- The intra-array reclassification applies to the tables and figures; RepeatMasker output files keep the original
+  class.
+- The landscape is computed from alignments that can overlap, so its sums differ slightly from the tables.
+- MmerSat03, MmerSat04 and the NUMTs have no experimental validation (FISH or PCR).
 
 ## Gene annotation
 
