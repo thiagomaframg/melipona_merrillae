@@ -220,6 +220,86 @@ BUSCO 5.8.2 on the proteins (longest isoform per gene, hymenoptera_odb12, n = 5,
 
 ![Functional annotation](figures/functional_overview.png)
 
+<!-- functional-charts -->
+#### Charts by database
+
+Click a database to open its chart.
+
+<details>
+<summary><b>InterPro</b>: 9,199 genes (87.2%)</summary>
+
+![Most frequent InterPro entries](figures/functional/interpro.png)
+
+Top 20 of 11,884 entries.
+
+</details>
+
+<details>
+<summary><b>Pfam</b>: 8,807 genes (83.5%)</summary>
+
+![Most frequent Pfam domains](figures/functional/pfam.png)
+
+Top 20 of 5,969 domains.
+
+</details>
+
+<details>
+<summary><b>GO</b>: 8,713 genes (82.6%)</summary>
+
+![Most frequent GO terms](figures/functional/go.png)
+
+Top 7 per ontology (BP: biological process; MF: molecular function; CC: cellular component). Root and obsolete terms are left out; broad terms still rank high because annotations include parent terms.
+
+</details>
+
+<details>
+<summary><b>KEGG KO</b>: 6,374 genes (60.4%)</summary>
+
+![Most frequent KEGG pathways](figures/functional/kegg.png)
+
+Top 20 pathways, global and overview maps excluded. Disease maps appear because KEGG pathways are shared across organisms.
+
+</details>
+
+<details>
+<summary><b>eggNOG</b>: 9,861 genes (93.4%)</summary>
+
+![COG categories (eggNOG)](figures/functional/eggnog_cog.png)
+
+9,080 genes have a COG category; a gene may have more than one.
+
+</details>
+
+<details>
+<summary><b>Swiss-Prot (insects)</b>: 4,550 genes (43.1%)</summary>
+
+![Species of the best Swiss-Prot hit](figures/functional/swissprot.png)
+
+Reflects which insects are best represented in Swiss-Prot, not only relatedness.
+
+</details>
+
+<details>
+<summary><b>SignalP</b>: 1,324 genes (12.5%)</summary>
+
+![Signal peptide length (SignalP 6.0)](figures/functional/signalp.png)
+
+All 1,324 predictions are Sec/SPI; 838 of them have no transmembrane helix (Phobius).
+
+</details>
+
+<details>
+<summary><b>Transmembrane helix (Phobius)</b>: 2,858 genes (27.1%)</summary>
+
+![Number of transmembrane helices (Phobius)](figures/functional/phobius.png)
+
+Genes with at least one predicted helix.
+
+</details>
+
+The same charts in a single interactive page: [docs/functional_annotation.html](docs/functional_annotation.html). GitHub shows only its source code, so download the file and open it in a browser.
+<!-- /functional-charts -->
+
 ### Caveats
 
 - 20 genes overlapping transposable elements could not be classified and were kept.
@@ -351,7 +431,7 @@ Details of the assembly steps (in Portuguese) are in [docs/metodologia_montagem.
 
 ```
 scripts/     analysis scripts, numbered in the order they were written
-docs/        assembly methods
+docs/        assembly methods, interactive functional annotation page
 resources/   satellite consensus sequences and the repeat library
 results/     BUSCO summaries, repeat tables, mitogenome gene table, allele frequencies
 figures/     figures used by the portal and this page

@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Melipona merrillae — functional annotation</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e2e2e2;--bg:#fbfbfa;--accent:#332288;--accent2:#0077BB;--rose:#CC6677}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.banner{background:#fff8e1;border-bottom:1px solid #f0e0a0;color:#6b5900;font-size:13px;padding:6px 16px;text-align:center}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:0 auto;padding:14px 16px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px}.brand i{font-style:italic}
+nav{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;gap:2px;flex-wrap:wrap;border-top:1px solid var(--line)}
+nav a{padding:9px 12px;font-size:14px;color:var(--muted);border-bottom:2px solid transparent}
+nav a.active,nav a:hover{color:var(--ink);border-bottom-color:var(--accent);text-decoration:none}
+main{max-width:1080px;margin:0 auto;padding:26px 16px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;border-bottom:1px solid var(--line);padding-bottom:5px}
+.sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.card .n{font-size:26px;font-weight:700;color:var(--accent)}.card .l{color:var(--muted);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:20px 0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px}
+.tile:hover{border-color:var(--accent);text-decoration:none}
+.tile h3{margin:0 0 6px;font-size:16px;color:var(--ink)}.tile p{margin:0;color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#f4f4f6}
+input[type=search]{width:100%;padding:11px 13px;font-size:16px;border:1px solid var(--line);border-radius:8px}
+.pill{display:inline-block;background:#eef;border:1px solid #dde;border-radius:12px;padding:1px 9px;font-size:12px;margin:2px 3px 2px 0}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+iframe.jb{width:100%;height:78vh;border:1px solid var(--line);border-radius:8px}
+footer{max-width:1080px;margin:30px auto;padding:16px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.hint{color:var(--muted);font-size:13px}
+
+nav a.active{color:var(--ink);border-bottom-color:var(--accent)}
+.aff{font-size:13px;color:var(--muted);padding-left:18px;margin:8px 0}
+.fx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start;margin:18px 0}
+@media (max-width:860px){.fx{grid-template-columns:minmax(0,1fr)}}
+.fx-panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.fx-panel h3{margin:0 0 4px}.fx-panel .hint{margin:0 0 10px}
+.fx-row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) auto;gap:8px;align-items:center;
+ font-size:13px;padding:3px 6px}
+.fx-lab{text-align:right;line-height:1.25;overflow-wrap:anywhere}.fx-val{color:var(--muted);min-width:44px}
+.fx-track{display:block;height:14px}.fx-bar{display:block;height:100%;background:#8a63a8;border-radius:0 3px 3px 0}
+.fx-db{width:100%;font-family:inherit;color:inherit;background:none;border:1px solid transparent;border-radius:6px;
+ cursor:pointer;padding:7px 6px}
+.fx-db .fx-bar{background:#9db8bc}.fx-db .fx-val{min-width:96px;text-align:left}
+.fx-db:hover{background:#f1f5f6}.fx-db[aria-pressed=true]{border-color:#1f6f78;background:#e8f1f2;font-weight:600}
+.fx-db[aria-pressed=true] .fx-bar{background:#1f6f78}
+.fx-static{margin:6px 0 18px}.fx-static summary{cursor:pointer;color:var(--muted);font-size:13px}
+.fig{margin:18px 0}.fig img{display:block;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.fig figcaption{margin-top:6px}
+.tw{overflow-x:auto}
+.hero{margin:0 0 22px}.hero img,.hero video{width:100%;max-height:430px;object-fit:cover;border-radius:10px;display:block}
+.slot{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--muted);
+ background:#f1f1f3;border:2px dashed #c9c9d1;border-radius:10px;font-size:14px}
+.slot-hero{height:260px}.gal .slot{height:200px;border-radius:8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:18px}
+.gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gal img,.gal video{width:100%;height:200px;object-fit:cover;display:block;cursor:pointer;background:#000}
+.gal video{cursor:default}
+.gal .emb{position:relative;padding-bottom:56.25%;height:0}
+.gal .emb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gal figcaption{padding:9px 11px;font-size:13px}.gal figcaption .cr{color:var(--muted);font-size:12px}
+.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:50;align-items:center;justify-content:center;padding:24px}
+.lb-in{max-width:92vw;max-height:92vh;text-align:center}
+.lb-in img{max-width:92vw;max-height:82vh;object-fit:contain}.lb-in p{color:#fff;font-size:14px;margin-top:10px}
+</style></head><body>
+<main><h1><i>Melipona merrillae</i> — functional annotation</h1>
+<p class="sub">10,553 protein-coding genes; longest isoform of each gene.
+<a href="https://github.com/thiagomaframg/melipona_merrillae">Repository</a></p>
+<div class="fx">
+<div class="fx-panel"><h3>a) Annotation coverage</h3>
+<p class="hint">Click a database. Bars: % of the protein-coding genes.</p><div id="fx-a"></div></div>
+<div class="fx-panel" id="fx-b" aria-live="polite"></div></div>
+<noscript><p class="hint">The interactive chart needs JavaScript; see the static figure below.</p></noscript>
+<script>(function(){
+var D={"total": 10553, "sources": [{"name": "InterPro", "n": 9199, "title": "Most frequent InterPro entries", "note": "Top 20 of 11,884 entries.", "bars": [["P-loop containing nucleoside triphosphate hydrolase (IPR027417)", 500, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR027417/"], ["Protein kinase-like domain superfamily (IPR011009)", 248, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011009/"], ["WD40/YVTN repeat-like-containing domain superfamily (IPR015943)", 215, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR015943/"], ["Zinc finger C2H2 superfamily (IPR036236)", 213, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR036236/"], ["Zinc finger, RING/FYVE/PHD-type (IPR013083)", 206, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR013083/"], ["Armadillo-type fold (IPR016024)", 203, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR016024/"], ["WD40-repeat-containing domain superfamily (IPR036322)", 201, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR036322/"], ["Zinc finger C2H2-type (IPR013087)", 198, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR013087/"], ["Immunoglobulin-like fold (IPR013783)", 183, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR013783/"], ["Protein kinase domain (IPR000719)", 169, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000719/"], ["WD40 repeat (IPR001680)", 169, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001680/"], ["PH-like domain superfamily (IPR011993)", 162, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011993/"], ["Leucine-rich repeat domain superfamily (IPR032675)", 145, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR032675/"], ["Armadillo-like helical (IPR011989)", 135, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011989/"], ["Tetratricopeptide-like helical domain superfamily (IPR011990)", 135, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011990/"], ["RNA-binding domain superfamily (IPR035979)", 133, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR035979/"], ["Nucleotide-binding alpha-beta plait domain superfamily (IPR012677)", 132, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012677/"], ["Homeodomain-like superfamily (IPR009057)", 131, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR009057/"], ["NAD(P)-binding domain superfamily (IPR036291)", 127, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR036291/"], ["Immunoglobulin-like domain superfamily (IPR036179)", 125, "https://www.ebi.ac.uk/interpro/entry/InterPro/IPR036179/"]]}, {"name": "Pfam", "n": 8807, "title": "Most frequent Pfam domains", "note": "Top 20 of 5,969 domains.", "bars": [["Zinc finger, C2H2 type (PF00096)", 163, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00096/"], ["Protein kinase domain (PF00069)", 155, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00069/"], ["WD domain, G-beta repeat (PF00400)", 127, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00400/"], ["7tm Odorant receptor (PF02949)", 114, "https://www.ebi.ac.uk/interpro/entry/pfam/PF02949/"], ["RNA recognition motif (PF00076)", 96, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00076/"], ["Ankyrin repeats (3 copies) (PF12796)", 87, "https://www.ebi.ac.uk/interpro/entry/pfam/PF12796/"], ["Homeodomain (PF00046)", 84, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00046/"], ["Helicase conserved C-terminal domain (PF00271)", 82, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00271/"], ["Immunoglobulin domain (PF13927)", 82, "https://www.ebi.ac.uk/interpro/entry/pfam/PF13927/"], ["Leucine rich repeat (PF13855)", 76, "https://www.ebi.ac.uk/interpro/entry/pfam/PF13855/"], ["Cytochrome P450 (PF00067)", 68, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00067/"], ["7 transmembrane receptor (rhodopsin family) (PF00001)", 64, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00001/"], ["DEAD/DEAH box helicase (PF00270)", 64, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00270/"], ["Ras family (PF00071)", 63, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00071/"], ["BTB/POZ domain (PF00651)", 62, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00651/"], ["Trypsin (PF00089)", 58, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00089/"], ["PDZ domain (PF00595)", 58, "https://www.ebi.ac.uk/interpro/entry/pfam/PF00595/"], ["Immunoglobulin I-set domain (PF07679)", 58, "https://www.ebi.ac.uk/interpro/entry/pfam/PF07679/"], ["Major Facilitator Superfamily (PF07690)", 54, "https://www.ebi.ac.uk/interpro/entry/pfam/PF07690/"], ["Protein tyrosine and serine/threonine kinase (PF07714)", 52, "https://www.ebi.ac.uk/interpro/entry/pfam/PF07714/"]]}, {"name": "GO", "n": 8713, "title": "Most frequent GO terms", "note": "Top 7 per ontology (BP: biological process; MF: molecular function; CC: cellular component). Root and obsolete terms are left out; broad terms still rank high because annotations include parent terms.", "bars": [["BP · cellular process", 4585, "https://www.ebi.ac.uk/QuickGO/term/GO:0009987"], ["BP · biological regulation", 2966, "https://www.ebi.ac.uk/QuickGO/term/GO:0065007"], ["BP · metabolic process", 2946, "https://www.ebi.ac.uk/QuickGO/term/GO:0008152"], ["BP · organic substance metabolic process", 2787, "https://www.ebi.ac.uk/QuickGO/term/GO:0071704"], ["BP · cellular metabolic process", 2734, "https://www.ebi.ac.uk/QuickGO/term/GO:0044237"], ["BP · primary metabolic process", 2631, "https://www.ebi.ac.uk/QuickGO/term/GO:0044238"], ["BP · regulation of biological process", 2618, "https://www.ebi.ac.uk/QuickGO/term/GO:0050789"], ["MF · binding", 2533, "https://www.ebi.ac.uk/QuickGO/term/GO:0005488"], ["MF · protein binding", 2469, "https://www.ebi.ac.uk/QuickGO/term/GO:0005515"], ["MF · catalytic activity", 2019, "https://www.ebi.ac.uk/QuickGO/term/GO:0003824"], ["MF · nucleic acid binding", 979, "https://www.ebi.ac.uk/QuickGO/term/GO:0003676"], ["MF · organic cyclic compound binding", 885, "https://www.ebi.ac.uk/QuickGO/term/GO:0097159"], ["MF · heterocyclic compound binding", 878, "https://www.ebi.ac.uk/QuickGO/term/GO:1901363"], ["MF · hydrolase activity", 828, "https://www.ebi.ac.uk/QuickGO/term/GO:0016787"], ["CC · intracellular anatomical structure", 4094, "https://www.ebi.ac.uk/QuickGO/term/GO:0005622"], ["CC · organelle", 3370, "https://www.ebi.ac.uk/QuickGO/term/GO:0043226"], ["CC · intracellular organelle", 3319, "https://www.ebi.ac.uk/QuickGO/term/GO:0043229"], ["CC · cytoplasm", 3195, "https://www.ebi.ac.uk/QuickGO/term/GO:0005737"], ["CC · membrane-bounded organelle", 2949, "https://www.ebi.ac.uk/QuickGO/term/GO:0043227"], ["CC · intracellular membrane-bounded organelle", 2803, "https://www.ebi.ac.uk/QuickGO/term/GO:0043231"], ["CC · nucleus", 2235, "https://www.ebi.ac.uk/QuickGO/term/GO:0005634"]]}, {"name": "KEGG KO", "n": 6374, "title": "Most frequent KEGG pathways", "note": "Top 20 pathways, global and overview maps excluded. Disease maps appear because KEGG pathways are shared across organisms.", "bars": [["Pathways in cancer", 197, "https://www.kegg.jp/pathway/map05200"], ["Thermogenesis", 177, "https://www.kegg.jp/pathway/map04714"], ["Huntington disease", 156, "https://www.kegg.jp/pathway/map05016"], ["Ribosome", 144, "https://www.kegg.jp/pathway/map03010"], ["Nucleocytoplasmic transport", 143, "https://www.kegg.jp/pathway/map03013"], ["Endocytosis", 143, "https://www.kegg.jp/pathway/map04144"], ["Human papillomavirus infection", 134, "https://www.kegg.jp/pathway/map05165"], ["Purine metabolism", 130, "https://www.kegg.jp/pathway/map00230"], ["Protein processing in endoplasmic reticulum", 126, "https://www.kegg.jp/pathway/map04141"], ["Human T-cell leukemia virus 1 infection", 123, "https://www.kegg.jp/pathway/map05166"], ["Alzheimer disease", 118, "https://www.kegg.jp/pathway/map05010"], ["Proteoglycans in cancer", 117, "https://www.kegg.jp/pathway/map05205"], ["Spliceosome", 116, "https://www.kegg.jp/pathway/map03040"], ["PI3K-Akt signaling pathway", 115, "https://www.kegg.jp/pathway/map04151"], ["Lysosome biogenesis", 107, "https://www.kegg.jp/pathway/map04142"], ["MAPK signaling pathway", 104, "https://www.kegg.jp/pathway/map04010"], ["Epstein-Barr virus infection", 104, "https://www.kegg.jp/pathway/map05169"], ["Parkinson disease", 103, "https://www.kegg.jp/pathway/map05012"], ["Viral carcinogenesis", 101, "https://www.kegg.jp/pathway/map05203"], ["Ubiquitin mediated proteolysis", 99, "https://www.kegg.jp/pathway/map04120"]]}, {"name": "eggNOG", "n": 9861, "title": "COG categories (eggNOG)", "note": "9,080 genes have a COG category; a gene may have more than one.", "bars": [["S  Function unknown", 2503, null], ["T  Signal transduction", 1412, null], ["O  Protein modification, turnover, chaperones", 806, null], ["K  Transcription", 742, null], ["U  Intracellular trafficking, secretion", 478, null], ["A  RNA processing and modification", 419, null], ["J  Translation, ribosomal structure", 405, null], ["I  Lipid metabolism", 369, null], ["G  Carbohydrate metabolism", 324, null], ["Z  Cytoskeleton", 297, null], ["P  Inorganic ion metabolism", 281, null], ["E  Amino acid metabolism", 280, null], ["C  Energy production and conversion", 253, null], ["L  Replication, recombination, repair", 218, null], ["D  Cell cycle control, division", 202, null], ["Q  Secondary metabolites", 188, null], ["B  Chromatin structure and dynamics", 147, null], ["F  Nucleotide metabolism", 95, null], ["H  Coenzyme metabolism", 86, null], ["W  Extracellular structures", 69, null], ["M  Cell wall/membrane biogenesis", 65, null], ["V  Defense mechanisms", 59, null], ["Y  Nuclear structure", 37, null], ["N  Cell motility", 10, null]]}, {"name": "Swiss-Prot (insects)", "n": 4550, "title": "Species of the best Swiss-Prot hit", "note": "Reflects which insects are best represented in Swiss-Prot, not only relatedness.", "bars": [["Drosophila melanogaster", 3491, null], ["Aedes aegypti", 121, null], ["Anopheles gambiae", 105, null], ["Bombyx mori", 97, null], ["Apis mellifera", 77, null], ["Drosophila pseudoobscura pseudoobscura", 77, null], ["Manduca sexta", 57, null], ["Blattella germanica", 33, null], ["Drosophila virilis", 33, null], ["Spodoptera frugiperda", 32, null], ["Culex quinquefasciatus", 27, null], ["Drosophila yakuba", 20, null], ["Other species (115)", 380, null]]}, {"name": "SignalP", "n": 1324, "title": "Signal peptide length (SignalP 6.0)", "note": "All 1,324 predictions are Sec/SPI; 838 of them have no transmembrane helix (Phobius).", "bars": [["≤ 15 aa", 34, null], ["16–18 aa", 247, null], ["19–21 aa", 376, null], ["22–24 aa", 295, null], ["25–27 aa", 174, null], ["28–30 aa", 77, null], ["31–40 aa", 98, null], ["≥ 41 aa", 23, null]]}, {"name": "Transmembrane helix (Phobius)", "n": 2858, "title": "Number of transmembrane helices (Phobius)", "note": "Genes with at least one predicted helix.", "bars": [["1 helix", 1297, null], ["2 helices", 347, null], ["3 helices", 150, null], ["4 helices", 202, null], ["5 helices", 94, null], ["6 helices", 141, null], ["7 helices", 191, null], ["8 helices", 48, null], ["9 helices", 49, null], ["10 helices", 67, null], ["11 helices", 78, null], ["12 helices", 133, null], ["13 helices", 30, null], ["14 helices", 11, null], ["15 or more", 20, null]]}]},A=document.getElementById('fx-a'),B=document.getElementById('fx-b');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function num(n){return n.toLocaleString('en-US');}
+function bar(w){return '<span class="fx-track"><span class="fx-bar" style="width:'+w.toFixed(1)+'%"></span></span>';}
+function show(i){
+ var s=D.sources[i],max=Math.max.apply(null,s.bars.map(function(b){return b[1];}));
+ Array.prototype.forEach.call(A.children,function(el,j){el.setAttribute('aria-pressed',j===i?'true':'false');});
+ B.innerHTML='<h3>b) '+esc(s.title)+'</h3><p class="hint">'+esc(s.note)+'</p>'+s.bars.map(function(b){
+  var lab=b[2]?'<a href="'+esc(b[2])+'" target="_blank" rel="noopener">'+esc(b[0])+'</a>':esc(b[0]);
+  return '<div class="fx-row"><span class="fx-lab">'+lab+'</span>'+bar(100*b[1]/max)+
+   '<span class="fx-val">'+num(b[1])+'</span></div>';}).join('');}
+D.sources.forEach(function(s,i){
+ var el=document.createElement('button'),pct=100*s.n/D.total;
+ el.type='button';el.className='fx-row fx-db';
+ el.innerHTML='<span class="fx-lab">'+esc(s.name)+'</span>'+bar(pct)+
+  '<span class="fx-val">'+num(s.n)+' ('+pct.toFixed(1)+'%)</span>';
+ el.addEventListener('click',function(){show(i);});A.appendChild(el);});
+show(D.sources.findIndex(function(s){return s.name==='eggNOG';}));
+})();</script>
+</main></body></html>

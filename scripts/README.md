@@ -20,6 +20,7 @@ Os caminhos apontam para `~/projetos/asf/seminigra/` no servidor original.
 | Mitogenoma | `49_mito_*`, `annotation/mitocurator/` |
 | Preparo do depósito (table2asn) | `81_*` a `85_*` |
 | Dados e figuras do portal | `86_portal_dados.py`, `87_portal_figuras.py` |
+| Gráficos da anotação funcional por banco | `91_portal_funcional.py`, `92_funcional_repositorio.py` |
 
 ## Testes e versões anteriores
 
