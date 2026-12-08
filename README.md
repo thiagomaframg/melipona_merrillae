@@ -187,8 +187,66 @@ BUSCO 5.8.2 on the proteins (longest isoform per gene, hymenoptera_odb12, n = 5,
 
 ## Mitogenome
 
-18,359 bp, 13 protein-coding genes, 22 tRNAs and 2 rRNAs. The core of the control region varies
-between molecules and has no consensus; the sequence there follows one real read.
+A circular molecule of **18,359 bp** (isolate CQ946, GC 11.9%) with **13 protein-coding genes, 22 tRNAs, 2 rRNAs**
+and an A+T-rich control region of 3,506 bp.
+
+![Mitogenome map](figures/mitogenome_map.png)
+
+### Method
+
+1. **Reads.** The nuclear genome carries many mitochondrial-derived copies (see [Repeats](#repeats)), so organellar ONT
+   reads were selected against *M. scutellaris* (KP202303) by aligned fraction (≥ 70%) and divergence (≤ 5.2%).
+2. **Sequence.** One turn of a hifiasm concatemer was polished with racon. Frameshifts in `nad1` and `nad4` were
+   corrected, and the segments flanking the control region were rebuilt with an anchored consensus (abPOA).
+3. **RNA-seq check.** The 13 coding sequences have at least 8× coverage (except 5 positions of `nad2`), with no
+   position where the RNA-seq majority differs.
+4. **Annotation.** MitoFinder, MITOS2, MiTFi, ARWEN and tRNAscan-SE, with boundaries curated by hand. A final run of
+   MitoCurator (in-house tool, not yet released) proposed no repair.
+
+Median ONT coverage of the organelle outside the control region is about 13,000×.
+
+### Protein-coding genes
+
+| Gene | Position | Strand | Amino acids | Start / stop | Identity to *M. scutellaris* (%) |
+|---|---|:---:|---:|---|---:|
+| `nad2` | 364–1345 | + | 327 | ATA / T | 95.7 |
+| `cox1` | 1601–3163 | + | 520 | ATT / TAA | 99.4 |
+| `cox2` | 3234–3908 | + | 224 | ATA / TAA | 98.7 |
+| `atp8` | 3991–4149 | + | 52 | ATA / TAA | 96.2 |
+| `atp6` | 4140–4823 | + | 227 | ATG / TAA | 99.1 |
+| `cox3` | 4839–5618 | + | 259 | ATG / TAA | 98.1 |
+| `nad3` | 5693–6046 | + | 117 | ATA / TAA | 96.6 |
+| `nad5` | 6399–8018 | − | 539 | ATA / TAA | 94.8 |
+| `nad4` | 8108–9413 | − | 435 | ATG / T | 96.1 |
+| `nad4L` | 9417–9692 | − | 91 | ATA / TAA | 94.5 |
+| `nad6` | 9872–10396 | + | 174 | ATG / TAA | 94.8 |
+| `cytb` | 10397–11540 | + | 381 | ATG / T | 98.2 |
+| `nad1` | 11605–12531 | − | 308 | ATA / TAA | 96.1 |
+
+A stop shown as "T" is completed by polyadenylation. The rRNAs are `rrnL` (1,338 bp) and `rrnS` (746 bp). The full
+table, including tRNAs, is [genes_v4.tsv](results/mitogenome/genes_v4.tsv).
+
+### Control region
+
+317 ONT reads span the whole region. Their length there varies (median 3.5 kb; 90% between 2.9 and 4.4 kb), and the
+structure is:
+
+1. a poly-T of variable length;
+2. a block of 12 repeat units of about 52 bp (641 bp), identical in most reads;
+3. (TA)n arrays interrupted by G, with a median of 2.2 kb and **no consensus**;
+4. a variable number of short TGTATATG(TA)5 blocks;
+5. a conserved 139 bp tail.
+
+The sequence reported for this region is that of **one representative read** (only the poly-T length was adjusted).
+Whether the variation reflects heteroplasmy, a mixture of individuals or sequencing error was not tested.
+
+### Caveats
+
+- This is not an independent *de novo* assembly, and no Illumina DNA reads were available for polishing.
+- Several tRNAs and the control region are supported by ONT reads only.
+- The `trnL1` 3′ end (69 nt) was set from its cloverleaf structure, which also defines the `nad1` start; RNA-seq does
+  not decide between the alternatives. `trnL1` and `trnE` are low-scoring predictions.
+- rRNA boundaries were inferred from neighbouring genes and homology; the 5′ end of `rrnS` is unresolved.
 
 ## Contaminant screening
 
