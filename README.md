@@ -50,6 +50,21 @@ Two satellites make up most of the repetitive fraction: **MmerSat02-196** (196 b
 **Mitogenome:** 18,359 bp, 13 protein-coding genes, 22 tRNAs and 2 rRNAs. The core of the control region varies
 between molecules and has no consensus; the sequence there follows one real read.
 
+## Contaminant screening
+
+The final assembly was screened and **no adaptor and no evidence of contamination** were found; nothing was removed.
+
+| Step | Input | Result |
+|---|---|---|
+| FCS-adaptor (`--euk`) | all scaffolds | no hits |
+| BLASTN megablast, `core_nt` (2026-11-21) | 25,760 windows of 10 kb, 215 Mb unmasked | 9 candidate windows, on 2 scaffolds |
+| BLASTX, `clustered_nr` (2026-11-20) | the 9 candidates | no sign of a foreign organism |
+| BLASTN without repeat masking | 8 scaffolds with unusual GC or coverage | arthropod hits only |
+
+Short matches outside Arthropoda (6.7 kb in total, on 9 scaffolds) include the candidate windows; those on scaffolds
+below the 1 kb flagging threshold were not reviewed at protein level. **Scope:** 2,098 scaffolds (567 Mb, 65% of the
+assembly), all at least 95.7% repeat-masked, had no hit and are essentially unassessed. FCS-GX was not run.
+
 ## Data
 
 | Library | Platform | Use |
@@ -89,8 +104,7 @@ Details of the assembly steps (in Portuguese) are in [docs/metodologia_montagem.
 - ONT, Hi-C and RNA-seq come from different individuals. Allele frequencies suggest that the ONT DNA mixes several
   haplotypes (about six), so the assembly is collapsed and unphased.
 - Median ONT coverage is lower in satellite arrays (26.6×) than elsewhere (64.2×); the cause is unresolved.
-- Contaminant screening found no contamination. The reported run was done on the version preceding the final one, which
-  differs only by the removal of 25 kb and an 8.7 kb inversion; highly repetitive scaffolds are barely assessable.
+- Contaminant screening could not assess much of the repetitive sequence (see above).
 - BUSCO 6.0.0 with miniprot 0.18 misreports the internal stop codon ("E") field in genome mode.
 
 ## Repository layout
