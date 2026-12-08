@@ -31,7 +31,13 @@ proteins, functional annotation, ncRNAs, repeats and the mitogenome. Sequence fi
 
 ### Genome size
 
-Flow cytometry gives **833 Mb**. This is the value used throughout; the final assembly (870.9 Mb) is about 105% of it.
+The genome size used throughout is **833 Mb** (0.85 pg), estimated by flow cytometry by
+Tavares et al. (2010); the final assembly (870.9 Mb) is about 105% of it. The value was published under the name
+*M. seminigra*, and the bees measured are not the individuals sequenced here.
+
+> Tavares MG, Carvalho CR, Soares FAF (2010) Genome size variation in *Melipona* species (Hymenoptera: Apidae) and
+> sub-grouping by their DNA content. *Apidologie* 41: 636–642.
+> [doi:10.1051/apido/20010023](https://doi.org/10.1051/apido/20010023)
 
 ![K-mer spectrum of the nanopore reads](figures/kmer_spectrum.png)
 
