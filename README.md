@@ -7,6 +7,19 @@ file names still use "seminigra".
 
 > **Status:** manuscript in preparation; sequence data are not yet public.
 
+![Adult Melipona merrillae, side view](photos/01_adult_bee.png)
+
+*Adult bee, side view. Photo: GPA-INPA collection.*
+
+## Photos
+
+| | |
+|:---:|:---:|
+| ![Bee foraging on an orange flower](photos/02_on_flower.jpg)<br>Foraging on a flower | ![Nest entrance](photos/03_nest_entrance.jpg)<br>Characteristic nest entrance (“uruçu-boca-de-renda”) |
+| ![Brood combs inside the hive](photos/04_brood_combs.jpg)<br>Inside the hive: brood combs and food pots | ![Honey pots inside the hive](photos/05_honey_pots.jpg)<br>Inside the hive: honey pots in the super |
+
+All photos: GPA-INPA collection.
+
 ## Genome portal
 
 **Portal:** under construction, not online yet.
@@ -242,6 +255,7 @@ docs/        assembly methods
 resources/   satellite consensus sequences and the repeat library
 results/     BUSCO summaries, repeat tables, mitogenome gene table
 figures/     figures used by the portal
+photos/      photos of the species (GPA-INPA collection)
 ```
 
 ## Reusing the scripts
@@ -253,7 +267,8 @@ installed separately. SignalP and Phobius require their own licences.
 ## License
 
 The scripts in `scripts/` are released under the [MIT License](LICENSE). The figures, results, resources and text
-describe a manuscript in preparation and are not covered by it.
+describe a manuscript in preparation and are not covered by it. The photos in `photos/` belong to the GPA-INPA
+collection and are not covered by it either; ask the GPA-INPA before reusing them.
 
 ## Contact
 
